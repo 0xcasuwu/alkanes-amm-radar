@@ -1,7 +1,4 @@
-{"_meta": true, "scanned_to": 978274, "scanned_from": 977775}
-{"height": 977794, "txid": "c349511687d90e0424e59cf0f958caa03c57b394172d14906d0dbfc6db055f49", "path": ["2:68479", "32:0"], "amount_in": 736570343846, "min_out": 83745, "deadline": 977813}
-{"height": 977818, "txid": "d773f2b655de99f6faedd5ae1d3dc4403d7e76703012b9d8ffe986017f9de65e", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 9000000000, "min_out": 702301, "deadline": 977835}
-{"height": 977887, "txid": "b18b02ca8ffb747bb11a7c7a1260433149f2f3ec42c44b08559ac6823b6e7834", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 4842221, "min_out": 51486106898, "deadline": 977905}
+{"_meta": true, "scanned_to": 978387, "scanned_from": 977888}
 {"height": 977893, "txid": "a617d7875934dcba5424fc68fb0b30a9865fa90761d3015beaeaede568fc597f", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 11506978000, "min_out": 1076793, "deadline": 977912}
 {"height": 977899, "txid": "05dad019496f930f90ea8b7fd1c20fab68f4ef77d0bc8c41aa27f20242e65d70", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 5000000000, "min_out": 496903, "deadline": 977918}
 {"height": 977899, "txid": "05fbf8b8b20aa754e4951b5771670287808f0dbd9b1d1178553b6fd9208af9c2", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 6000000000, "min_out": 595105, "deadline": 977918}
@@ -50,3 +47,4 @@
 {"height": 978241, "txid": "daa4abefddb84a14f887c42af97439fbf23a80632de2f99303031fca958e40ca", "path": ["2:0", "2:69"], "amount_in": 59739860, "min_out": 262229295496727222, "deadline": 978260}
 {"height": 978251, "txid": "308a1c648f2cb3be09b2359b3e2577d7fd28c665e8e155b932f9d35f4dcab800", "path": ["2:0", "2:69"], "amount_in": 300000000, "min_out": 1296141464185800180, "deadline": 978269}
 {"height": 978251, "txid": "8b5a65c520a30f0bfa7adc2f8e88b599f35d60a27efd7fd83c6394ae4744b8c8", "path": ["2:0", "2:69"], "amount_in": 81071938, "min_out": 350269001364586014, "deadline": 978269}
+{"height": 978350, "txid": "37a393e82821cc64df64590c973d0c6638fd3263c7733afde3f9c5842afd5b89", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 283532833, "min_out": 22294, "deadline": 978365}
