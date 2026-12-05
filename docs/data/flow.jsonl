@@ -1,4 +1,4 @@
-{"_meta": true, "scanned_to": 978865, "scanned_from": 978366}
+{"_meta": true, "scanned_to": 978917, "scanned_from": 978418}
 {"height": 978463, "txid": "85ee3c10f32241b757dc57d4dd27fae276e4ac593d7f15b75af0f3c53245b675", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 11000000000, "min_out": 869125, "deadline": 978482}
 {"height": 978466, "txid": "660a5a1e08a4fa39a432b8f151db0eceb07958aa0a7e8ee3cccab913b451e51a", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 116883, "min_out": 1328353372, "deadline": 978485}
 {"height": 978472, "txid": "f7f7435bb8ad90c5f410810cc98016c869863dba24eb6ba1d57d90fae3388966", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 8388, "min_out": 95000000, "deadline": 978487}
@@ -25,3 +25,7 @@
 {"height": 978845, "txid": "a0e3226e80ee7a8e7f5dcdafedd76882f5bf38b34dbdf3ac4e0ceff307e60776", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 1471548, "min_out": 16651123739, "deadline": 978864}
 {"height": 978852, "txid": "dce88848e2288deb6e87d0b62d8dbd6a8cb5cb74c979013d304a529d216f4366", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 26280125966, "min_out": 1986129, "deadline": 978869}
 {"height": 978862, "txid": "88c78619b5e16e3f245e2e3bb6d766a62b0bc0fafa390c2d1d5ff473bf5eb637", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 10093375323, "min_out": 718038, "deadline": 978879}
+{"height": 978881, "txid": "1a5543caf3423a36db9c996b61104bf9feb8bd120934f96ce3fd790414864ec6", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 14820662937, "min_out": 1058094, "deadline": 978900}
+{"height": 978889, "txid": "59e9e492edb6f2617c13881b65dc3e5573d8c309cd003b050f6d0364b5ed59ee", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 130869, "min_out": 1658107187, "deadline": 978908}
+{"height": 978900, "txid": "3f5b54abb00cffbd161c95231650b40328807cd6b9eac6940e020f81113d32b0", "path": ["32:0", "2:68479", "2:69"], "amount_in": 32314, "min_out": 256046567078652393, "deadline": 978916}
+{"height": 978910, "txid": "cf872a10141ee15b049e40f49e1e3c1923e0f5c512b3be1d348a5dbeefab60ed", "path": ["32:0", "2:68479", "4:8888"], "amount_in": 1219621, "min_out": 14677569456, "deadline": 978928}
