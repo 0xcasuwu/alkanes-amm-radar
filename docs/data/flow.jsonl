@@ -1,4 +1,4 @@
-{"_meta": true, "scanned_to": 981322, "scanned_from": 980823}
+{"_meta": true, "scanned_to": 981325, "scanned_from": 980826}
 {"height": 980858, "txid": "3c5d7f3fa897b42a8b521dc55d272ba0c8c845c5b30e077ebb8325b8eb1bbbf5", "path": ["32:0", "2:77623"], "amount_in": 78707, "min_out": 215540307, "deadline": 340282366920938463463374607431768211455}
 {"height": 980862, "txid": "f4794f25dc995c83d0bd01229bf0a5984c423df55926d2c90babdff2c5a66978", "path": ["4:8888", "2:68479", "4:21"], "amount_in": 2540000000, "min_out": 249822, "deadline": 980880}
 {"height": 980902, "txid": "90abee0b52e85ae84a15505b11434471de2c326ab6def10e1bb904dad90157a9", "path": ["2:68479", "4:21"], "amount_in": 10504707146243, "min_out": 1329510, "deadline": 980921}
@@ -15,3 +15,4 @@
 {"height": 981283, "txid": "237b729545cee49684daff2e6097f642e562cbbaa9005e041a22e51e49c1653e", "path": ["2:0", "32:0"], "amount_in": 240274591, "min_out": 94313, "deadline": 981292}
 {"height": 981306, "txid": "287237d42d943c71bbd0d68bf6e28260fd632dfd26347b7b6d37423efe867abd", "path": ["4:8888", "2:68479", "4:21"], "amount_in": 1180865690, "min_out": 95537, "deadline": 981324}
 {"height": 981314, "txid": "376365aefe606d868be1a174356df522cb9cca645631c4e036efdeece7b5ab2c", "path": ["4:8888", "2:68479", "4:21"], "amount_in": 28000000000, "min_out": 2274384, "deadline": 981332}
+{"height": 981325, "txid": "5854e5df18ae3abdeb06c4ba5f9766cd047dac49892ade2a8e6b15d57bbe339a", "path": ["4:21", "2:68479", "4:8888"], "amount_in": 249750, "min_out": 2783331004, "deadline": 981344}
