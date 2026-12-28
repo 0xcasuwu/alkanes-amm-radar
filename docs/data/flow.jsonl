@@ -1,4 +1,4 @@
-{"_meta": true, "scanned_to": 981910, "scanned_from": 981411}
+{"_meta": true, "scanned_to": 981911, "scanned_from": 981411}
 {"height": 981413, "txid": "80af78c322259c214f1a900d30d7572078f35b4301f5adde5fc04f0c59c5fcab", "path": ["4:8888", "2:68479", "4:21"], "amount_in": 1646206590, "min_out": 134273, "deadline": 981432}
 {"height": 981424, "txid": "99d30bf96e74eced6ec010c96404448cf02ea45546de0e50375cbd8b09a61cb8", "path": ["4:8888", "2:68479", "4:21"], "amount_in": 976516156, "min_out": 79287, "deadline": 981441}
 {"height": 981438, "txid": "6a53e887eea6927b66ed69bb700e55a3cd299dc1f394c2bcbb367abe4b8e98c7", "path": ["4:8888", "2:68479", "32:0"], "amount_in": 300000000, "min_out": 25316, "deadline": 981451}
